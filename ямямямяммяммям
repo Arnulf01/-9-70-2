@@ -1,0 +1,60 @@
+#include <iostream>
+
+using namespace std;
+
+int main() {
+	setlocale(LC_ALL, "RU");
+	cout << "Введите число от 1 до 100 : ";
+
+	int namber;
+	cin >> namber;
+
+	if (namber >= 0 and namber <= 10) {
+		cout << "Ваше число подходит под условие номер 1 ";
+	}
+
+	if (namber >= 11 and namber  <= 20) {
+		cout << "Ваше число пододит под условие номер 2 ";
+	}
+
+	if (namber >= 21 and namber  <= 30) {
+		cout << "Ваше число подходит под условие номер 3 ";
+	}
+
+	if (namber >= 31 and namber  <= 40) {
+		cout << "ваше число подходит под условие номер 4 ";
+	}
+
+	if (namber >= 41 and namber  <= 50) {
+		cout << "ваше число подходит под условие номер 5 ";
+	}
+
+	if (namber >= 51 and namber  <= 60) {
+		cout << "ваше число подходит под условие номер 6 ";
+	}
+
+	if (namber >= 61 and namber  <= 70) {
+		cout << "воше число подходит под условие номер 7 ";
+	}
+
+	if (namber >= 71 and namber  <= 80) {
+		cout << "ваше число подходит под условие номер 8 ";
+	}
+
+	if (namber >= 81 and namber  <= 90) {
+		cout << "ваше число подходит под условие номер 9 ";
+	}
+
+	if (namber >= 91 and namber  <= 100) {
+		cout << "ваше число подходит под условие номер 10 ";
+	}
+
+	if (namber < 0) {
+		cout << "Число не подходит оно < 0";
+	}
+
+	if (namber > 100) {
+		cout << "Число не подходит оно > 100";
+	}
+
+	}
