@@ -13,48 +13,50 @@ int main() {
 		cout << "Ваше число подходит под условие номер 1 ";
 	}
 
-	if (namber >= 11 and namber  <= 20) {
+	else if (namber >= 11 and namber <= 20) {
 		cout << "Ваше число пододит под условие номер 2 ";
 	}
 
-	if (namber >= 21 and namber  <= 30) {
+	else if (namber >= 21 and namber <= 30) {
 		cout << "Ваше число подходит под условие номер 3 ";
 	}
 
-	if (namber >= 31 and namber  <= 40) {
+	else if (namber >= 31 and namber <= 40) {
 		cout << "ваше число подходит под условие номер 4 ";
 	}
 
-	if (namber >= 41 and namber  <= 50) {
+	else if (namber >= 41 and namber <= 50) {
 		cout << "ваше число подходит под условие номер 5 ";
 	}
 
-	if (namber >= 51 and namber  <= 60) {
+	else if (namber >= 51 and namber <= 60) {
 		cout << "ваше число подходит под условие номер 6 ";
 	}
 
-	if (namber >= 61 and namber  <= 70) {
+	else if (namber >= 61 and namber <= 70) {
 		cout << "воше число подходит под условие номер 7 ";
 	}
 
-	if (namber >= 71 and namber  <= 80) {
+	else if (namber >= 71 and namber <= 80) {
 		cout << "ваше число подходит под условие номер 8 ";
 	}
 
-	if (namber >= 81 and namber  <= 90) {
+	else if (namber >= 81 and namber <= 90) {
 		cout << "ваше число подходит под условие номер 9 ";
 	}
 
-	if (namber >= 91 and namber  <= 100) {
+	else if (namber >= 91 and namber <= 100) {
 		cout << "ваше число подходит под условие номер 10 ";
 	}
 
-	if (namber < 0) {
+	else if (namber < 0) {
 		cout << "Число не подходит оно < 0";
 	}
 
-	if (namber > 100) {
+	else if (namber > 100) {
+	
 		cout << "Число не подходит оно > 100";
 	}
 
-	}
+	return 0;
+} 
